@@ -1,5 +1,27 @@
 # Changelog
 
+## v3.12.0 (2026-12-28)
+
+### Features
+
+- Read cdm ink tank levels and scanner flatbed images ([`bc34462`](https://github.com/chemelli74/aiohpprinter/commit/bc344620343829449b1af71aba60e3b952883d5f))
+
+
+### Build system
+
+- Add lower bounds to all dependencies ([`a42a91b`](https://github.com/chemelli74/aiohpprinter/commit/a42a91b5d36d1a6312c359ded29d382c6eb55e66))
+
+
+### Documentation
+
+- Contrib-readme-action has updated readme ([`9844aea`](https://github.com/chemelli74/aiohpprinter/commit/9844aeab8a932f054ff501d00fe736674ad577f7))
+
+
+### Testing
+
+- Add hp smart tank 580-590 series cdm fixture ([`33ad369`](https://github.com/chemelli74/aiohpprinter/commit/33ad36932c2a64f23b243dde7df5dcb31792d205))
+
+
 ## v3.11.1 (2026-12-21)
 
 ### Bug fixes
