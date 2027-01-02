@@ -282,6 +282,13 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/APplays-dev">
+                    <img src="https://avatars.githubusercontent.com/u/227711437?v=4" width="100;" alt="APplays-dev"/>
+                    <br />
+                    <sub><b>APplays-dev</b></sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/bannanenbaer">
                     <img src="https://avatars.githubusercontent.com/u/254690040?v=4" width="100;" alt="bannanenbaer"/>
                     <br />
@@ -302,6 +309,8 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
                     <sub><b>Servaas Vandecappelle</b></sub>
                 </a>
             </td>
+		</tr>
+		<tr>
             <td align="center">
                 <a href="https://github.com/Valexander7">
                     <img src="https://avatars.githubusercontent.com/u/156557593?v=4" width="100;" alt="Valexander7"/>
@@ -309,8 +318,6 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
                     <sub><b>Valexander7</b></sub>
                 </a>
             </td>
-		</tr>
-		<tr>
             <td align="center">
                 <a href="https://github.com/meteorkin">
                     <img src="https://avatars.githubusercontent.com/u/148410565?v=4" width="100;" alt="meteorkin"/>
