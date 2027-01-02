@@ -1,5 +1,17 @@
 # Changelog
 
+## v3.12.2 (2027-01-02)
+
+### Bug fixes
+
+- Skip cartridgeverylow entries before the device state ([`75297da`](https://github.com/chemelli74/aiohpprinter/commit/75297daa481506965820081fd31a200b81ad54e4))
+
+
+### Documentation
+
+- Add instructions for ai coding agents ([`ce270e6`](https://github.com/chemelli74/aiohpprinter/commit/ce270e6208bdc6523514fe63093d75455a7c66d6))
+
+
 ## v3.12.1 (2026-12-31)
 
 ### Bug fixes
